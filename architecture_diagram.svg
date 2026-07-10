@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8f4ea"/>
+      <stop offset="100%" stop-color="#e3efe7"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 28px Georgia, serif; fill: #19323c; }
+      .label { font: 600 18px Arial, sans-serif; fill: #19323c; }
+      .small { font: 14px Arial, sans-serif; fill: #2f4858; }
+      .box { fill: #fffdf8; stroke: #2f4858; stroke-width: 2; rx: 20; }
+      .accent { fill: #dbeadf; stroke: #3d6b5c; stroke-width: 2; rx: 20; }
+      .warm { fill: #f5e7cf; stroke: #9c6b2f; stroke-width: 2; rx: 20; }
+      .arrow { stroke: #2f4858; stroke-width: 3; fill: none; marker-end: url(#marker); }
+    </style>
+    <marker id="marker" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#2f4858"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <text x="60" y="70" class="title">Sherlock Real-Time Candidate Identification</text>
+  <text x="60" y="105" class="small">Prototype architecture for multi-signal evidence fusion during live interviews</text>
+
+  <rect x="60" y="150" width="250" height="180" class="warm"/>
+  <text x="90" y="190" class="label">Live Inputs</text>
+  <text x="90" y="225" class="small">Participant metadata</text>
+  <text x="90" y="255" class="small">Speech segments + transcript</text>
+  <text x="90" y="285" class="small">Webcam / face presence</text>
+  <text x="90" y="315" class="small">Screen share + join events</text>
+
+  <rect x="380" y="120" width="290" height="120" class="box"/>
+  <text x="410" y="160" class="label">Metadata Pipeline</text>
+  <text x="410" y="195" class="small">Fuzzy name match</text>
+  <text x="410" y="220" class="small">Email alignment</text>
+
+  <rect x="380" y="270" width="290" height="120" class="box"/>
+  <text x="410" y="310" class="label">Audio Pipeline</text>
+  <text x="410" y="345" class="small">Speaking share</text>
+  <text x="410" y="370" class="small">Question vs answer behavior</text>
+
+  <rect x="380" y="420" width="290" height="120" class="box"/>
+  <text x="410" y="460" class="label">Video Pipeline</text>
+  <text x="410" y="495" class="small">Face visibility ratio</text>
+  <text x="410" y="520" class="small">Webcam + screen share signals</text>
+
+  <rect x="760" y="220" width="320" height="200" class="accent"/>
+  <text x="790" y="265" class="label">Evidence Aggregator</text>
+  <text x="790" y="305" class="small">Weighted fusion per participant</text>
+  <text x="790" y="335" class="small">Continuous confidence updates</text>
+  <text x="790" y="365" class="small">Abstain when evidence is weak</text>
+  <text x="790" y="395" class="small">Maintain decision timeline</text>
+
+  <rect x="760" y="470" width="320" height="140" class="warm"/>
+  <text x="790" y="510" class="label">Decision + Explanation</text>
+  <text x="790" y="545" class="small">Top candidate ranking</text>
+  <text x="790" y="570" class="small">Human-readable evidence summary</text>
+
+  <path d="M310 240 C340 240 345 180 380 180" class="arrow"/>
+  <path d="M310 240 C340 240 345 330 380 330" class="arrow"/>
+  <path d="M310 240 C340 240 345 480 380 480" class="arrow"/>
+  <path d="M670 180 C715 180 715 270 760 270" class="arrow"/>
+  <path d="M670 330 C715 330 715 320 760 320" class="arrow"/>
+  <path d="M670 480 C715 480 715 370 760 370" class="arrow"/>
+  <path d="M920 420 L920 470" class="arrow"/>
+</svg>

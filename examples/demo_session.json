@@ -1,0 +1,108 @@
+{
+  "session": {
+    "session_id": "demo-session",
+    "candidate_name": "Aarav Mehta",
+    "candidate_email": "aarav.mehta@gmail.com",
+    "interviewer_names": ["Priya Sharma", "Dev Khanna"],
+    "start_time": "2026-07-10T09:00:00Z"
+  },
+  "events": [
+    {
+      "participant_id": "p1",
+      "event_type": "join",
+      "timestamp": "2026-07-10T08:59:50Z",
+      "display_name": "Priya Sharma",
+      "email": "priya@sherlock.sh"
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "join",
+      "timestamp": "2026-07-10T09:00:15Z",
+      "display_name": "MacBook Pro",
+      "email": "aarav.mehta@gmail.com"
+    },
+    {
+      "participant_id": "p3",
+      "event_type": "join",
+      "timestamp": "2026-07-10T09:00:55Z",
+      "display_name": "Dev Khanna",
+      "email": "dev@sherlock.sh"
+    },
+    {
+      "participant_id": "p1",
+      "event_type": "webcam",
+      "timestamp": "2026-07-10T09:01:00Z",
+      "webcam_on": true
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "webcam",
+      "timestamp": "2026-07-10T09:01:01Z",
+      "webcam_on": true
+    },
+    {
+      "participant_id": "p3",
+      "event_type": "webcam",
+      "timestamp": "2026-07-10T09:01:02Z",
+      "webcam_on": true
+    },
+    {
+      "participant_id": "p1",
+      "event_type": "speech",
+      "timestamp": "2026-07-10T09:01:10Z",
+      "speech_duration_seconds": 6,
+      "transcript": "Can you walk me through your background?"
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "speech",
+      "timestamp": "2026-07-10T09:01:25Z",
+      "speech_duration_seconds": 24,
+      "transcript": "Sure, I am Aarav and I have been building data platforms for the last three years."
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "face",
+      "timestamp": "2026-07-10T09:01:26Z",
+      "face_visible_seconds": 24
+    },
+    {
+      "participant_id": "p1",
+      "event_type": "face",
+      "timestamp": "2026-07-10T09:01:27Z",
+      "face_visible_seconds": 8
+    },
+    {
+      "participant_id": "p3",
+      "event_type": "face",
+      "timestamp": "2026-07-10T09:01:28Z",
+      "face_visible_seconds": 10
+    },
+    {
+      "participant_id": "p3",
+      "event_type": "speech",
+      "timestamp": "2026-07-10T09:01:35Z",
+      "speech_duration_seconds": 5,
+      "transcript": "What kind of systems have you deployed recently?"
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "name_update",
+      "timestamp": "2026-07-10T09:01:40Z",
+      "display_name": "Aarav M"
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "speech",
+      "timestamp": "2026-07-10T09:01:55Z",
+      "speech_duration_seconds": 35,
+      "transcript": "I recently built a fraud review pipeline with Python, FastAPI, and event-driven scoring."
+    },
+    {
+      "participant_id": "p2",
+      "event_type": "screen_share",
+      "timestamp": "2026-07-10T09:02:20Z",
+      "screen_share_on": true
+    }
+  ]
+}

@@ -191,38 +191,6 @@ The score is a weighted fusion of the following signals:
 | Join timing | 0.03 | Joining near the scheduled time is mildly useful. |
 | Screen share | 0.02 | Helpful in technical rounds, intentionally low weight. |
 
-When `OPENAI_API_KEY` is present, transcript labeling can use an LLM first and fall back to heuristics if the API is unavailable.
-
-The prototype avoids over-committing too early. Final session status is:
-
-- `identified` when confidence is high and clearly ahead of the runner-up
-- `leaning` when one participant leads but uncertainty remains
-- `ambiguous` when the evidence is still too mixed
-- `insufficient_data` when there is not enough signal yet
-
-## Bonus-point coverage
-
-| Bonus point | Status | How this repo covers it |
-| --- | --- | --- |
-| Use multiple weak signals | Implemented | Metadata, Q/A behavior, speaking share, face presence, webcam, join timing, screen share |
-| Produce a confidence score | Implemented | Per-participant ranked confidence after every event |
-| Explain why a participant was selected | Implemented | Evidence breakdown plus explanation endpoint |
-| Continue learning as more interview data becomes available | Implemented in prototype form | Feedback endpoint recalibrates signal weights across confirmed sessions |
-| Work in real time | Implemented | Event-driven ingestion with immediate rescoring |
-| Gracefully handle uncertainty | Implemented | `identified`, `leaning`, `ambiguous`, `insufficient_data` |
-
-## Demo scenario included
-
-`examples/demo_session.json` simulates a meeting where:
-
-- The candidate joins as `MacBook Pro`
-- The candidate still has the correct email
-- Two interviewers are present
-- The candidate later renames to `Aarav M`
-- The candidate answers questions, speaks the most, and shares screen
-
-This demonstrates why Sherlock should rely on multiple weak signals rather than a single name match.
-
 ## Evaluation and edge cases
 
 ### Tested edge cases
@@ -247,14 +215,3 @@ This demonstrates why Sherlock should rely on multiple weak signals rather than 
 3. Upgrade lightweight calibration into a richer learned model using replayed historical interviews.
 4. Use face embeddings or resume/profile photos when permissioned reference images exist.
 5. Add explicit abstention routing when confidence stays low for too long.
-
-## Suggested demo video structure
-
-For the 5 to 10 minute walkthrough:
-
-1. Explain the ambiguity problem and why single-rule systems fail.
-2. Show the architecture diagram and scoring philosophy.
-3. Run `python main.py` and explain the output.
-4. Start the API locally and show `/docs`.
-5. Walk through `examples/demo_session.json`.
-6. End with trade-offs, failure modes, and what you would productionize next.
